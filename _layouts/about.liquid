@@ -37,6 +37,8 @@ layout: default
       </div>
     {% endif %}
 
+    <div class="clearfix">{{ content }}</div>
+
     {% if page.social %}
       <div class="social">
         <div class="contact-icons">
@@ -44,8 +46,6 @@ layout: default
         </div>
       </div>
     {% endif %}
-
-    <div class="clearfix">{{ content }}</div>
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
