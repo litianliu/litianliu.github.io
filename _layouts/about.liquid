@@ -11,14 +11,6 @@ layout: default
       {% endif %}
     </h1>
     
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">
-          {% include social.liquid %}
-        </div>
-      </div>
-    {% endif %}
-    
     <p class="desc">{{ page.subtitle }}</p>
   </header>
 
@@ -42,6 +34,14 @@ layout: default
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
+      </div>
+    {% endif %}
+
+    {% if page.social %}
+      <div class="social">
+        <div class="contact-icons">
+          {% include social.liquid %}
+        </div>
       </div>
     {% endif %}
 
