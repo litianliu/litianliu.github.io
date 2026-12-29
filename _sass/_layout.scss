@@ -39,25 +39,17 @@ body.sticky-bottom-footer {
 }
 
 // Social
-.social {
-  width: 100%;
-  text-align: center !important;
-  margin-top: 0.8rem;
-  margin-bottom: 1.5rem;
-}
-
-.social .contact-icons {
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center;
+.profile .social {
   width: 100%;
   text-align: center;
-  gap: 0.8rem;
-  font-size: 1rem;
+  margin-top: 0.8rem;
 }
 
-.social .contact-icons a {
-  margin: 0 0.2rem;
+.profile .contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  font-size: 1rem;
 }
 
 // TODO: redefine content layout.
