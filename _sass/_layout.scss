@@ -38,6 +38,16 @@ body.sticky-bottom-footer {
   }
 }
 
+.social {
+  text-align: left;
+}
+
+.social .contact-icons {
+  text-align: left;
+  justify-content: flex-start;
+  font-size: 1.2rem; // Adjust icon size here
+}
+
 // TODO: redefine content layout.
 
 /******************************************************************************
