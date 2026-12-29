@@ -38,14 +38,26 @@ body.sticky-bottom-footer {
   }
 }
 
+// Social
 .social {
-  text-align: center;
+  width: 100%;
+  text-align: center !important;
+  margin-top: 0.8rem;
+  margin-bottom: 1.5rem;
 }
 
 .social .contact-icons {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center;
+  width: 100%;
   text-align: center;
-  justify-content: flex-start;
-  font-size: 1.2rem; // Adjust icon size here
+  gap: 0.8rem;
+  font-size: 1rem;
+}
+
+.social .contact-icons a {
+  margin: 0 0.2rem;
 }
 
 // TODO: redefine content layout.
